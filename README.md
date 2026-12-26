@@ -1,7 +1,9 @@
 # Hazewick Connect
 
 A fast, lightweight client for everyone who works on servers, for macOS, Windows and Linux: files,
-terminal, tunnels, remote desktop, Kubernetes and server status in one app. Free, no account, no tracking.
+terminal, tunnels, remote desktop, Kubernetes and server status in one app. No account, no tracking.
+
+**Free for private use.** Business use needs permission from Filteredmedia.
 
 **[Download the latest version](https://github.com/filteredmedia/camo-connect-releases/releases/latest)**
 

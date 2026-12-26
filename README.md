@@ -1,7 +1,7 @@
 # Hazewick Connect
 
 A fast, lightweight client for everyone who works on servers, for macOS, Windows and Linux: files,
-terminal, tunnels, remote desktop, Kubernetes and server status in one app. No account, no tracking.
+terminal, tunnels, remote desktop, Kubernetes and server status in one app. No account needed, no tracking.
 
 **Free for private use and for organizations with fewer than 50 staff.** Larger organizations need a license from Filteredmedia.
 

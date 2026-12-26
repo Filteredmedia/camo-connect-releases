@@ -3,7 +3,7 @@
 A fast, lightweight client for everyone who works on servers, for macOS, Windows and Linux: files,
 terminal, tunnels, remote desktop, Kubernetes and server status in one app. No account, no tracking.
 
-**Free for private use.** Business use needs permission from Filteredmedia.
+**Free for private use and for organizations with fewer than 50 staff.** Larger organizations need a license from Filteredmedia.
 
 **[Download the latest version](https://github.com/filteredmedia/camo-connect-releases/releases/latest)**
 

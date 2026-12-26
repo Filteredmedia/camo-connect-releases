@@ -5,7 +5,7 @@ terminal, tunnels, remote desktop, Kubernetes and server status in one app. No a
 
 **Free for private use and for organizations with fewer than 25 people.** From 25 people, an organization needs a license from Filteredmedia: [license@hazewick.com](mailto:license@hazewick.com).
 
-**[Download the latest version](https://github.com/filteredmedia/camo-connect-releases/releases/latest)**
+**[Download the latest version](https://github.com/filteredmedia/hazewick-connect-releases/releases/latest)**
 
 ![Hazewick Connect: a local folder on the left, an SFTP server on the right, transfers running below](images/main-window.png)
 
@@ -56,6 +56,6 @@ on Windows and Linux the installer removes the old app, on macOS drag the old "C
 macOS may ask to use "Camo Connect" in your keychain: that is where your passwords are, so choose **Always Allow**.
 
 ## Questions or problems?
-Open an [issue](https://github.com/filteredmedia/camo-connect-releases/issues). It is public, so leave out server
+Open an [issue](https://github.com/filteredmedia/hazewick-connect-releases/issues). It is public, so leave out server
 names, addresses and passwords. If Hazewick Connect saves you time, you can
 [buy me a coffee](https://buymeacoffee.com/filteredmedia).

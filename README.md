@@ -3,7 +3,7 @@
 A fast, lightweight client for everyone who works on servers, for macOS, Windows and Linux: files,
 terminal, tunnels, remote desktop, Kubernetes and server status in one app. No account needed, no tracking.
 
-**Free for private use and for organizations with fewer than 25 people.** From 25 people, an organization needs a license from Filteredmedia: [license@hazewick.com](mailto:license@hazewick.com).
+**Free for private use and for organizations with fewer than 25 people.** From 25 people, an organization needs a license from Hazewick: [license@hazewick.com](mailto:license@hazewick.com).
 
 **[Download the latest version](https://github.com/filteredmedia/hazewick-connect-releases/releases/latest)**
 
@@ -59,3 +59,5 @@ macOS may ask to use "Camo Connect" in your keychain: that is where your passwor
 Open an [issue](https://github.com/filteredmedia/hazewick-connect-releases/issues). It is public, so leave out server
 names, addresses and passwords. If Hazewick Connect saves you time, you can
 [buy me a coffee](https://buymeacoffee.com/filteredmedia).
+
+Hazewick is a trade name of Filtered Media.

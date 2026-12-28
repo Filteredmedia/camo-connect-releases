@@ -28,6 +28,8 @@ terminal, tunnels, remote desktop, Kubernetes and server status in one app. No a
 | Fedora, Red Hat, openSUSE | `.rpm` |
 | Other Linux (x86-64) | `.AppImage` |
 
+The "Source code" files on each release are added by GitHub. They only contain this page, not the app.
+
 You don't need `latest.json` and `.app.tar.gz`: the app uses those to update itself.
 
 ## First start

@@ -58,6 +58,6 @@ macOS may ask to use "Camo Connect" in your keychain: that is where your passwor
 ## Questions or problems?
 Open an [issue](https://github.com/filteredmedia/hazewick-connect-releases/issues). It is public, so leave out server
 names, addresses and passwords. If Hazewick Connect saves you time, you can
-[buy me a coffee](https://buymeacoffee.com/filteredmedia).
+[buy me a coffee](https://buymeacoffee.com/hazewick).
 
 Hazewick is a trade name of Filtered Media.

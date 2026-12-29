@@ -3,7 +3,7 @@
 A fast, lightweight client for everyone who works on servers, for macOS, Windows and Linux: files,
 terminal, tunnels, remote desktop, Kubernetes and server status in one app. No account needed, no tracking.
 
-**Free for private use and for organizations with fewer than 25 people.** From 25 people, an organization needs a license from Hazewick: [license@hazewick.com](mailto:license@hazewick.com).
+**Free for everyone**: at home, for freelancers, and for companies and other organizations of any size.
 
 **[Download the latest version](https://github.com/filteredmedia/hazewick-connect-releases/releases/latest)**
 

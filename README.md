@@ -1,7 +1,10 @@
 # Hazewick Connect
 
-A fast, lightweight client for everyone who works on servers, for macOS, Windows and Linux: files,
-terminal, tunnels, remote desktop, Kubernetes and server status in one app. No account needed, no tracking.
+Transfer your files, and see how safely they travel. Hazewick Connect is a free SFTP and FTP client for macOS, Windows
+and Linux. Drag files between your computer and your server, over SFTP, FTP and more. The app tells you if the
+connection is rated good, fair or weak, and why. A terminal, tunnels and remote desktop are in there too.
+
+No account needed, and the app doesn't track you.
 
 **Free for everyone**: at home, for freelancers, and for companies and other organizations of any size.
 
